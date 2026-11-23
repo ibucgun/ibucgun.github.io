@@ -21,7 +21,7 @@
   </noscript>
 
   {%- comment -%} Hekim fotoğrafı yalnız ana sayfada görünür; iç sayfalar önceden yüklemez. {%- endcomment %}
-  {% if page.url == "/" %}<link rel="preload" as="image" href="/images/avatar.webp" fetchpriority="high">{% endif %}
+  {% if page.url == "/" %}<link rel="preload" as="image" href="/images/avatar.webp" imagesrcset="/images/avatar.webp 400w, /images/avatar-800.webp 800w" imagesizes="(max-width: 600px) calc(100vw - 40px), (max-width: 960px) 360px, 400px" fetchpriority="high">{% endif %}
   {% endif %}
 
   <meta name="description" content="{% if page.description %}{{ page.description | truncate: 160 }}{% else %}{{ site.description | truncate: 160 }}{% endif %}" />
