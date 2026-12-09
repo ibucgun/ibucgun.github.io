@@ -107,27 +107,45 @@
       // GA4'te phone_click ve whatsapp_click "anahtar etkinlik" olarak işaretli olmalı;
       // link_location için etkinlik kapsamlı özel boyut tanımlı olmalı.
       // Yol tarifi: Google Haritalar bağlantıları (ana sayfadaki harita görseli, /iletisim) → directions_click.
-      // GA4'te anahtar etkinlik değil; ara ölçüm.
+      // Ara ölçümler (anahtar etkinlik değil): directions_click, email_click (yalnız bilgi@ adresi;
+      // blog yazısındaki "e-posta ile paylaş" sayılmaz), instagram_click, phone_copy (masaüstünde
+      // numarayı kopyalayan ziyaretçi; tel: bağlantısına tıklamaz).
+      function konumBul(el) {
+        return !el || !el.closest ? 'icerik'
+             : el.closest('.nav-wrapper') ? 'menu'
+             : el.closest('.modern-hero-layout') ? 'hero'
+             : el.closest('.sabit-cubuk') ? 'sabit_cubuk'
+             : el.closest('.page-footer') ? 'footer'
+             : el.closest('.tms-cta-section') ? 'cta'
+             : el.closest('.post-cta') ? 'cta'
+             : el.closest('.modern-contact-card') ? 'iletisim_karti'
+             : 'icerik';
+      }
+
       document.addEventListener('click', function (e) {
-        var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me/"], a[href*="maps.google."], a[href*="maps.app.goo.gl"], a[href*="google.com/maps"]');
+        var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me/"], a[href*="maps.google."], a[href*="maps.app.goo.gl"], a[href*="google.com/maps"], a[href^="mailto:bilgi@"], a[href*="instagram.com/"]');
         if (!a) return;
         var href = a.getAttribute('href');
-        var konum = a.closest('.nav-wrapper') ? 'menu'
-                  : a.closest('.modern-hero-layout') ? 'hero'
-                  : a.closest('.sabit-cubuk') ? 'sabit_cubuk'
-                  : a.closest('.page-footer') ? 'footer'
-                  : a.closest('.tms-cta-section') ? 'cta'
-                  : a.closest('.post-cta') ? 'cta'
-                  : a.closest('.modern-contact-card') ? 'iletisim_karti'
-                  : 'icerik';
         var olay = href.indexOf('tel:') === 0 ? 'phone_click'
                  : href.indexOf('wa.me/') > -1 ? 'whatsapp_click'
+                 : href.indexOf('mailto:') === 0 ? 'email_click'
+                 : href.indexOf('instagram.com/') > -1 ? 'instagram_click'
                  : 'directions_click';
         gtag('event', olay, {
-          link_location: konum
+          link_location: konumBul(a)
         });
         loadGA();
       }, true);
+
+      document.addEventListener('copy', function () {
+        var secim = window.getSelection && window.getSelection();
+        if (!secim || String(secim).replace(/\D/g, '').indexOf('5510334896') === -1) return;
+        var dugum = secim.anchorNode;
+        gtag('event', 'phone_copy', {
+          link_location: konumBul(dugum && dugum.nodeType === 1 ? dugum : dugum && dugum.parentElement)
+        });
+        loadGA();
+      });
     })();
   </script>
 
