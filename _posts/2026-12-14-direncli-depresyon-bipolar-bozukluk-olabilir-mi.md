@@ -19,13 +19,15 @@ refs:
   - "Vieta E, McIntyre RS, Suppes T, et al. Defining treatment-resistant bipolar depression: recommendations from the ISBD Task Force. <i>Bipolar Disord.</i> 2025;27(6):411-423. doi:10.1111/bdi.70048"
 ---
 
-En az iki antidepresan yeterli doz ve sürede kullanıldığı hâlde yeterli yanıt alınamayan depresyona genellikle [tedaviye dirençli depresyon](/tedaviye-direncli-depresyon) denir. Dirençli görünen depresyonların çoğu bipolar bozukluk değildir ama hastaların azımsanmayacak bir bölümünde bipolar bozukluk gözden kaçmış olabilir.<sup>[1]</sup> Bu nedenle ilaçlara yanıt alınamadığında tanının da yeniden değerlendirilmesi önerilir.<sup>[1][2]</sup>
+En az iki antidepresan yeterli doz ve sürede kullanıldığı hâlde yeterli yanıt alınamayan depresyona genellikle tedaviye dirençli depresyon denir. Dirençli görünen depresyonların çoğu bipolar bozukluk değildir. Hastaların küçük ama önemli bir bölümünde ise bipolar bozukluk ya da ona yakın, daha hafif bir tablo gözden kaçmış olabilir.<sup>[1]</sup> Bu nedenle ilaçlara yanıt alınamadığında tanının da yeniden değerlendirilmesi önerilir.<sup>[1][2]</sup>
+
+Yetersiz doz ya da süre, ilacın düzenli alınmaması, bedensel hastalıklar ve madde kullanımı da depresyonun dirençli görünmesine yol açabilir.<sup>[1]</sup> Bu nedenlerin nasıl araştırıldığını [tedaviye dirençli depresyon](/tedaviye-direncli-depresyon#degerlendirme) sayfasında anlattım.
 
 ## Dirençli depresyonun altında neden bipolar bozukluk olabilir?
 
-Dirençli depresyonun altında bipolar bozukluk bulunabilir, çünkü bipolar bozukluk çoğu hastada depresyonla başlar ve yükselme dönemleri kolayca gözden kaçar. Yükselme dönemleri mani (belirgin taşkınlık) ve hipomanidir (maniden hafif seyreden taşkınlık).
+Dirençli depresyonun altında bipolar bozukluk bulunabilir, çünkü bipolar bozukluk çoğu hastada depresyonla başlar ve yükselme dönemleri kolayca gözden kaçar. Yükselme dönemleri mani ve hipomanidir. Manide duygudurum ve enerji belirgin biçimde yükselir, bazı hastalarda coşku yerine sinirlilik öne çıkar. Hipomani aynı tablonun daha hafif seyreden biçimidir.<sup>[3]</sup>
 
-Bipolar bozukluğu olan 1.081 hastanın incelendiği bir çalışmada ilk hastalık dönemi hastaların %59'unda depresyondu. Mani yaşanmayan, hipomani ve depresyon dönemleriyle seyreden bipolar II bozuklukta bu oran %78'e çıkıyordu.<sup>[5]</sup> Dokuz çalışmanın birleştirildiği bir meta-analizde de benzer bir oran (%58) bulunmuştur.<sup>[6]</sup>
+Bipolar bozukluğu olan 1.081 hastanın incelendiği bir çalışmada ilk hastalık dönemi hastaların %59'unda depresyondu. Mani yaşanmayan, hipomani ve depresyon dönemleriyle seyreden bipolar II bozuklukta bu oran %78'e çıkıyordu.<sup>[5]</sup> Birçok çalışmanın sonuçlarını birlikte değerlendiren bir meta-analizde, bu bilgiyi veren dokuz çalışmadan benzer bir oran (%58) elde edilmiştir.<sup>[6]</sup>
 
 Hastalar hekime daha çok depresyon belirtileri için başvurur. Geçmişteki hipomani dönemini hatırlamayabilir ya da hastalık belirtisi olarak görmeyebilirler. Depresyon sırasında hatırlamak daha da zorlaşır.<sup>[3]</sup> Birçok hasta hipomaniyi hoş bir dönem olarak yaşadığı için o sırada yardım aramaz.<sup>[4]</sup>
 
@@ -37,79 +39,80 @@ Depresyon ile bipolar depresyonu ayıran temel bilgi, geçmişte mani ya da hipo
 
 ### Olağan iyi günler ile hipomani arasındaki fark nedir?
 
-Hipomani, kişinin her zamanki hâlinden belirgin biçimde farklı olan ve çevresindekilerin de fark edebildiği bir dönemdir.<sup>[3][4]</sup> Olağan iyi günlerde böyle bir değişiklik beklenmez. Aradaki sınırı çizmek her zaman kolay olmaz.<sup>[4]</sup> Aşağıdaki tablo genel bir fikir verir, kendi kendinize tanı koymanız için hazırlanmadı.
+Hipomani, kişinin her zamanki hâlinden belirgin biçimde farklı olan ve çevresindekilerin de fark edebildiği bir dönemdir.<sup>[3][4]</sup> Olağan iyi günlerde böyle bir değişiklik beklenmez. Aradaki sınırı çizmek çoğu zaman zordur.<sup>[4]</sup> Aşağıdaki tablo genel bir fikir verir, kendi kendinize tanı koymanız için hazırlanmadı.
 
 | Dönem | En kısa süre | Nasıl görünür |
 |---|---|---|
-| Olağan iyi günler | Süre ölçütü yok | Kişi her zamanki hâlindedir |
+| Olağan iyi günler | Süre ölçütü yok | Kişi neşeli ya da enerjik olabilir ama davranışı her zamankinden belirgin biçimde farklı değildir |
 | Hipomani | Art arda 4 gün | Kişi için olağan dışıdır, çevresi fark edebilir, günlük yaşamı belirgin biçimde bozmaz |
-| Mani | 1 hafta (hastaneye yatış gerekiyorsa daha kısa olabilir) | Günlük yaşamı belirgin biçimde bozabilir, hastaneye yatış gerekebilir |
+| Mani | 1 hafta (hastaneye yatış gerekiyorsa daha kısa olabilir) | Günlük yaşamı belirgin biçimde bozar, hastaneye yatış gerektirir ya da gerçeklikten kopma (psikotik belirtiler) eşlik eder |
 
-Tablodaki süreler DSM-5 tanı ölçütlerine dayanır.<sup>[3]</sup> Hem mani hem hipomanide enerji artışına az uykuyla yetinme, çok konuşma, düşüncelerin hızlanması, kendine güvenin artması ve art arda işlere girişme gibi belirtiler eşlik edebilir.<sup>[3]</sup> Hipomani döneminde kişi kısa süreliğine olağandan daha iyi işlev gösterebilir.<sup>[3]</sup> Bu da dönemin hastalık olarak fark edilmesini zorlaştırır.
+Tablonun hipomani ve mani satırları, psikiyatride kullanılan DSM-5 tanı ölçütlerine dayanır. Her ikisinde de duygudurum yükselir ya da kişi kolay öfkelenir hâle gelir, enerjisi de artar. Az uykuyla yetinme, çok konuşma, düşüncelerin hızlanması, kendine güvenin artması ve art arda işlere girişme bu tabloya eşlik edebilir.<sup>[3]</sup> Hipomani döneminde kişi kısa süreliğine olağandan daha iyi işlev gösterebilir.<sup>[3]</sup> Bu da dönemin hastalık olarak fark edilmesini zorlaştırır.
+
+{% include acil-kutusu.html metin="Belirgin taşkınlık, gerçeklik değerlendirmesinde bozulma, kendine ya da başkalarına zarar verme riski veya intihar düşünceleri varsa randevu beklemeden <b>112 Acil Çağrı Merkezi'ni arayın</b> veya en yakın hastanenin acil servisine başvurun." %}
 
 ## Dirençli depresyonda bipolar bozukluğu düşündüren ipuçları nelerdir?
 
-Dirençli depresyonda bipolar bozukluğu düşündüren başlıca ipuçları ailede bipolar bozukluk bulunması, depresyona psikotik belirtilerin eşlik etmesi ve depresyonun erken yaşta başlamasıdır.<sup>[7]</sup> Bu ipuçlarının hiçbiri tek başına tanı koydurmaz, hekimin geçmişi daha ayrıntılı araştırması için bir nedendir.<sup>[1][3]</sup>
+Dirençli depresyonda bipolar bozukluğu düşündüren başlıca ipuçları ailede bipolar bozukluk bulunması, depresyona psikotik belirtilerin eşlik etmesi ve depresyonun erken yaşta başlamasıdır.<sup>[1][7]</sup> Bu ipuçlarının hiçbiri tek başına tanı koydurmaz, hekimin geçmişi daha ayrıntılı araştırması için bir nedendir.<sup>[1][3]</sup>
 
-İzlem çalışmalarında sonradan bipolar bozukluk tanısı konmasıyla en tutarlı ilişkisi bulunan özellikler şunlardır:
+Depresyon tanısı alan hastaların izlendiği çalışmalarda, sonradan bipolar bozukluk tanısı konmasıyla en tutarlı ilişkisi bulunan özellikler şunlardır:
 
 * Ailede bipolar bozukluk bulunması<sup>[7][8]</sup>
 * Depresyon sırasında psikotik belirtiler (gerçekte olmayan sesler duymak ya da gerçekle bağdaşmayan inançlar) görülmesi<sup>[7][8]</sup>
-* İlk depresyonun erken yaşta başlaması<sup>[7]</sup> (kılavuzda 25 yaş öncesi olarak geçer<sup>[3]</sup>)
+* İlk depresyonun erken yaşta başlaması<sup>[7]</sup> (CANMAT ve ISBD'nin 2018 bipolar bozukluk kılavuzunda 25 yaş öncesi olarak geçer<sup>[3]</sup>)
 
-Kılavuzda ve derlemelerde sayılan diğer ipuçları şunlardır:<sup>[1][3][4]</sup>
+Aynı kılavuzda ve derlemelerde sayılan diğer ipuçları şunlardır:<sup>[1][3][4]</sup>
 
+* Geçmişte kısa süren, tanı ölçütlerini tam doldurmayan hipomani belirtileri görülmesi<sup>[1][7]</sup>
 * Çok sayıda depresyon dönemi geçirilmesi
 * Depresyona düşünce hızlanması, huzursuzluk, sinirlilik ya da duygudurumda dalgalanmanın eşlik etmesi (karma özellikler)
 * Aşırı uyku, iştah artışı, kollarda ve bacaklarda ağırlık hissi (atipik özellikler)
 * Depresyonun doğumdan sonra başlaması
-* Antidepresan kullanırken belirgin hızlanma, sinirlilik ya da hipomani belirtileri ortaya çıkması
-* Antidepresanlardan yarar görülmemesi
+* Antidepresan kullanırken düşünce ve davranışlarda hızlanma, sinirlilik ya da hipomani belirtileri ortaya çıkması
+* Antidepresanın başlangıçta iyi gelip etkisini kısa sürede yitirmesi<sup>[1]</sup>
 
-Bu ikinci gruptaki özelliklerin bir bölümünde çalışma sonuçları tutarlı değildir. Örneğin atipik özelliklerin sonradan bipolar bozukluk gelişeceğini gösterip göstermediği konusunda çelişkili bulgular vardır.<sup>[7]</sup>
+Bu ikinci gruptaki özelliklerin bir bölümünde çalışma sonuçları tutarlı değildir. Örneğin atipik özelliklerin sonradan bipolar bozukluk tanısı konacağını gösterip göstermediği konusunda çelişkili bulgular vardır.<sup>[7]</sup>
 
-Bipolar bozukluk tanısının gereğinden fazla konması da bir sorundur. Borderline kişilik bozukluğu, dikkat eksikliği ve hiperaktivite bozukluğu (DEHB) ile alkol ve madde kullanımının belirtileri mani ve hipomaniyle karışabilir.<sup>[3]</sup> Doğru tanı bu durumların her biri için farklı bir tedavi anlamına gelir.<sup>[1]</sup>
+Bazı durumlarda bipolar bozukluk tanısının gereğinden fazla konabildiğine de dikkat çekiliyor. Dikkat eksikliği ve hiperaktivite bozukluğu (DEHB) ile alkol ve madde kullanımının belirtileri mani ve hipomaniyle karışabilir. Duygularda ve ilişkilerde belirgin dalgalanmayla seyreden borderline kişilik bozukluğu için de aynı durum geçerlidir.<sup>[3]</sup> Doğru tanı bu durumların her biri için farklı bir tedavi anlamına gelir.<sup>[1]</sup>
 
 ## Depresyon zamanla bipolar bozukluğa döner mi?
 
-Depresyon tanısı alan hastaların çoğunda sonradan bipolar bozukluk görülmez, bir bölümünde ise ilk mani ya da hipomani dönemi yıllar sonra ortaya çıkar. Bu bölümün ne kadar olduğu, çalışmanın yöntemine göre değişiyor:
+Depresyon bipolar bozukluğa dönüşmez, bazı hastalarda ilk mani ya da hipomani dönemi sonradan görülür ve tanı buna göre değişir. Depresyon tanısı alan hastaların çoğunda böyle bir dönem görülmez. Tanının ne sıklıkta değiştiği, çalışmanın yöntemine göre farklı bulunuyor:
 
-* Hastaların ortalama 12–18 yıl izlendiği çalışmalar birleştirildiğinde oran yaklaşık dörtte birdir (%22,5). Bipolar bozukluğa geçiş olasılığı ilk 5 yılda en yüksektir.<sup>[7]</sup>
+* Hastaların ortalama 12–18 yıl izlendiği çalışmalar birleştirildiğinde oran dörtte bire yakındır (%22,5). Bipolar bozukluk tanısı konma olasılığı ilk 5 yılda en yüksektir. Çalışmaların niteliği çok değişken olduğu için bu oran yaklaşık bir değerdir.<sup>[7]</sup>
 * Danimarka'da hastanelerin psikiyatri kayıtlarından 91.587 kişinin incelendiği bir çalışmada 20 yıllık oran %8,4'tür. Araştırmacılar, yalnız kayıtlara dayandığı için bu oranın daha düşük çıkmış olabileceğini belirtiyor.<sup>[8]</sup>
 
 Bu çalışmalar yalnız dirençli depresyonu olan hastaları incelemedi. Oranlar tek bir kişide ne olacağını da göstermez.
 
 ## Bipolar bozukluk tanısı konursa depresyon tedavisi nasıl değişir?
 
-Bipolar bozukluk tanısı konursa depresyon tedavisinde genellikle duygudurum düzenleyiciler ve bazı atipik antipsikotikler (yeni kuşak antipsikotik ilaçlar) tercih edilir.<sup>[1]</sup> Duygudurum düzenleyiciler, lityum gibi mani ve depresyon dönemlerini dengelemeye yönelik ilaçlardır. Bipolar depresyonda antidepresanların tek başına kullanılması önerilmez.<sup>[9]</sup> Kullanılan antidepresanın sürdürülüp sürdürülmeyeceğine hekim, görülen yarara ve yan etkilere bakarak karar verir.<sup>[1]</sup>
+Bipolar bozukluk tanısı konursa depresyon tedavisinde genellikle duygudurum düzenleyiciler ve bazı atipik antipsikotikler (yeni kuşak antipsikotik ilaçlar) tercih edilir.<sup>[1]</sup> Duygudurum düzenleyiciler, lityum gibi mani ve depresyon dönemlerini dengelemeye yönelik ilaçlardır. Bipolar depresyonda antidepresanların tek başına kullanılması önerilmez.<sup>[9]</sup> Kullanılan antidepresanın sürdürülüp sürdürülmeyeceğine hekim, görülen yarara ve yan etkilere bakarak karar verir. İlaç kesilecekse doz azaltılarak bırakılır.<sup>[1]</sup>
 
 Tedavinin ayrıntılarını [bipolar bozukluk](/bipolar-bozukluk) sayfasında, bu ilaçlara da yeterli yanıt alınamadığında yapılabilecekleri [tedaviye dirençli bipolar depresyon](/blog/tedaviye-direncli-bipolar-depresyon) yazımda anlattım.
 
-## Dirençli depresyonda bipolar bozukluk konuşulurken sık duyduklarım
+## Depresyonda bipolar bozukluk olasılığı konuşulurken sık duyduklarım
 
-Dirençli depresyonda bipolar bozukluk olasılığını konuşurken hastalardan sık duyduğum üç cümle var.
+Depresyon tanısı olan hastalarla bipolar bozukluk olasılığını konuşurken sık duyduğum üç cümle var.
 
-### "Bipolar bozukluğum olsa bilirdim, hiç taşkınlık yaşamadım"
+### "Bipolar bozukluğum olsa bilirdim, hiç sinirlilik ya da taşkınlık yaşamadım"
 
-Hipomani her zaman taşkınlık olarak hatırlanmaz. Geriye dönüp bakıldığında verimli, enerjik ve az uykuyla yetinilen günler gibi görünebilir. Bu belirtileri hastanın yakınları kendisinden daha kolay fark edebilir.<sup>[4]</sup>
+Hipomani çoğu zaman bu kelimelerle hatırlanmaz. Geriye dönüp bakıldığında verimli, enerjik ve az uykuyla yetinilen günler gibi görünebilir. Her verimli dönem de hipomani değildir. Hipomani belirtilerini hastanın yakınları kendisinden daha kolay fark edebilir.<sup>[4]</sup>
 
 ### "Antidepresan çok iyi geldi, hiç bu kadar enerjik olmamıştım"
 
-Enerjinin geri gelmesi depresyonun düzelmesinin bir parçası olabilir. Az uyuduğunuz hâlde yorulmuyorsanız, düşünceleriniz hızlandıysa ve her zamankinden çok konuşuyorsanız bunu hekiminize bekletmeden bildirin. Antidepresan kullanırken ortaya çıkan böyle bir değişiklik tek başına bipolar bozukluk tanısı koydurmaz ama tanının yeniden değerlendirilmesi önerilir.<sup>[1]</sup>
+Enerjinin geri gelmesi depresyonun düzelmesinin bir parçası olabilir. Az uyuduğunuz hâlde yorulmuyorsanız, düşünceleriniz hızlandıysa ve her zamankinden çok konuşuyorsanız bunu hekiminize bekletmeden bildirin. Antidepresan kullanırken böyle bir değişiklik olduğunda tanının yeniden değerlendirilmesi önerilir.<sup>[1]</sup>
 
-### "Tanım değiştiyse yıllarca yanlış tedavi almışım"
+### "Tanı değiştiyse yıllarca yanlış tedavi almışım"
 
-İlk tanı, konduğu günkü tabloya göre doğru olabilir. Henüz mani ya da hipomani görülmemişse bipolar bozukluk da henüz ortaya çıkmamıştır ve o dönemdeki depresyon tanısı yerindedir.<sup>[8]</sup> İlk yükselme dönemi görüldüğünde tanı ve tedavi buna göre güncellenir.
+İlk tanı, konduğu günkü tabloya göre doğru olabilir. O güne kadar mani ya da hipomani görülmediyse bipolar bozukluk henüz ortaya çıkmamıştır ve depresyon tanısı yerindedir.<sup>[8]</sup> Bazı hastalarda ise önceki bir hipomani dönemi sonradan fark edilir. Bu dönemleri geriye dönük saptamak zor olabilir.<sup>[3]</sup> Her iki durumda da tanı ve tedavi yeni bilgiye göre güncellenir.
 
 ## Dirençli depresyonda hasta ve yakınları neler yapabilir?
 
 Dirençli depresyonda hasta ve yakınları, geçmişteki yükselme dönemlerini hekime anlatarak ve duygudurumu düzenli kaydederek tanının netleşmesine yardımcı olabilir.
 
-* **Geçmişteki farklı dönemleri anlatın.** Az uykuyla yetindiğiniz, çok enerjik ve plan dolu günler sorulmadıkça akla gelmeyebilir.
-* **Bir yakınınızın gözlemlerini paylaşmasını isteyin.** Kılavuz, mümkün olduğunca yakınlardan da bilgi alınmasını önerir.<sup>[3]</sup>
-* **Duygudurum günlüğü tutun.** Her gün duygudurumunuzu, uykunuzu ve enerjinizi kısaca not edin. Düzenli kayıt, zamanla belirginleşen bipolar bozukluğun fark edilmesine yardımcı olabilir.<sup>[3]</sup>
+* Geçmişteki farklı dönemleri anlatın. Az uykuyla yetindiğiniz, çok enerjik ve plan dolu günler sorulmadıkça akla gelmeyebilir.
+* Bir yakınınızın gözlemlerini paylaşmasını isteyin. CANMAT ve ISBD kılavuzu, mümkün olduğunca yakınlardan da bilgi alınmasını önerir.<sup>[3]</sup>
+* Duygudurum günlüğü tutun. Her gün duygudurumunuzu, uykunuzu ve enerjinizi kısaca not edin. Düzenli kayıt, zamanla belirginleşen bipolar bozukluğun fark edilmesine yardımcı olabilir.<sup>[3]</sup>
 * **İlacınızı kendiliğinizden bırakmayın, dozunu değiştirmeyin.** Bipolar bozukluktan şüpheleniyorsanız bunu önce hekiminizle konuşun.
 
-{% include acil-kutusu.html %}
-
-Dirençli depresyon nedeniyle başvuran hastalarda bipolar bozukluktan şüphelendiğimde Hipomani Soru Listesi (HCL-32) ve Duygudurum Bozuklukları Ölçeği (MDQ) gibi tarama ölçeklerinden de yararlanıyorum. Bu ölçekler tek başına tanı koydurmaz, sonuç yüksek çıkarsa daha ayrıntılı bir değerlendirme gerekir.<sup>[2]</sup> Adana Çukurova'daki muayenehanemde değerlendirmenin nasıl ilerlediğini [bipolar bozukluk](/bipolar-bozukluk#muayenehane) sayfasında bulabilirsiniz.
+Bu bilgilere ek olarak, dirençli depresyonda bipolar bozukluktan şüphelendiğimde Hipomani Soru Listesi (HCL-32) ve Duygudurum Bozuklukları Ölçeği (MDQ) gibi tarama ölçeklerinden de yararlanıyorum. Bu ölçekler tek başına tanı koydurmaz. Yüksek puan daha ayrıntılı bir değerlendirme gerektirir, düşük puan da bipolar bozukluğu dışlamaz.<sup>[2][3]</sup> Adana Çukurova'daki muayenehanemde değerlendirmenin nasıl ilerlediğini [bipolar bozukluk](/bipolar-bozukluk#muayenehane) sayfasında bulabilirsiniz.
