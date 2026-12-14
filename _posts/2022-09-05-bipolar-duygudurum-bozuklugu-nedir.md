@@ -5,7 +5,7 @@ permalink: /:title
 author: "Uzm. Dr. İsmail Buçgün"
 category: "Bipolar Bozukluk"
 description: Bipolar duygudurum bozukluğu nedir? Bipolar ne demektir? Duygudurum nedir? Bipolar bozukluğun diğer isimleri nelerdir?
-last_modified_at: 2026-10-13
+last_modified_at: 2026-12-14
 ---
 
 Bipolar duygudurum bozukluğu, yaklaşık her 40-50 kişiden birini etkileyen, arada iyilik hallerinin olduğu hastalık dönemleri ile seyreden, kronik bir psikiyatrik hastalıktır. Başka bir tanımlamayla **biyolojik, genetik ve çevresel bir çok etkene bağlı olarak ortaya
@@ -21,4 +21,4 @@ Bi iki, polar kutup demektir. **Bipolar iki kutuplu anlamına gelir. Bu isim has
 Günlük yaşamda herkesin dünyasında inişler çıkışlar olur. Herkes
 günlük yaşamında dakikalar, saatler veya bazen birkaç gün süren öfke, sevinç, üzüntü, coşku,keder, huzursuzluk, endişe duyguları arasında iniş çıkışlar yaşayabilir. Bipolar bozuklukta bu inişler daha derin, çıkışlar daha yükseğe olur, aralarda normal duygudurum dönemleri olur. Bu değişimler duyguların yanında düşünceleri, davranışları, uykuyu, iştahı, fiziksel sağlığı ve kişinin işlevselliğini etkiler. Yani bipolar bozukluk duygularda, düşüncelerde, enerjide ve davranışlarda aşırı değişikliklerle seyreden, kişinin kendisini aşırı coşkulu (mani/hipomani dönemleri) veya çok durgun (depresyon) hissetmesine yol açan, tedavi edilebilen bir ruhsal hastalıktır. Bazı kişilerde ise bu duygu iniş çıkışları saf çökkünlük ya da çoşku/sinirlilik olarak görülmez, her ikisinin karışımı (karma belirtili) yani hem depresyon hem de mani belirtileri bir arada görülebilir. **Duygudurum değişimleri günlük yaşam olayları ile bağlantılı olmayabilir.**
 
-Adana'da psikiyatri alanında hizmet veren muayenehanemde bipolar bozukluk tanılı hastalara güncel tedavi kılavuzları doğrultusunda ve klinik deneyimimle tanı, tedavi ve takip hizmeti vermekteyim. Değerlendirme ve tedavi süreci hakkında ayrıntılı bilgi için **[bipolar bozukluk](/bipolar-bozukluk)** sayfasına bakabilir, randevu için **[randevu](/randevu)** sayfasını kullanabilirsiniz.
+Hastalığın belirtilerini, tedavi seçeneklerini ve Adana Çukurova'daki muayenehanemde değerlendirmeyi nasıl yaptığımı [bipolar bozukluk](/bipolar-bozukluk) sayfasında anlattım.

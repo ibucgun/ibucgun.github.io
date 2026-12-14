@@ -5,7 +5,7 @@ permalink: /:title
 author: "Uzm. Dr. İsmail Buçgün"
 category: "Bipolar Bozukluk"
 description: Bipolar duygudurum bozukluğu kimlerde görülür? Nedeni nedir? Genetik midir?
-last_modified_at: 2026-10-13
+last_modified_at: 2026-12-14
 ---
 
 Bipolar duygudurum bozukluğu ya da kısa adıyla bipolar bozukluk herkeste görülebilir. Dünyada 18 yaş üstü toplam nüfusun yaklaşık **yüzde 1-2’sinin bipolar bozukluk** hastalığına sahip olduğu düşünülmektedir. Bu da, **ülkemizde yaklaşık 1,5-2 milyon kişinin**, dünyada ise yaklaşık 250 milyon kişinin hastalığa sahip olduğu anlamına gelmektedir.
@@ -30,4 +30,4 @@ Genetik faktörler tüm hastalığı açıklayamazlar. Akrabasında bipolar bozu
 
 Tek yumurta ikizleri genetik olarak aynı olmalarına karşın birisinde bipolar bozukluk hastalığı görüldüğünde **diğerinde görülme oranı %45-60'dır.**
 
-Adana'da psikiyatri alanında hizmet veren muayenehanemde bipolar bozukluk tanılı hastalara güncel tedavi kılavuzları doğrultusunda ve klinik deneyimimle tanı, tedavi ve takip hizmeti vermekteyim. Değerlendirme ve tedavi süreci hakkında ayrıntılı bilgi için **[bipolar bozukluk](/bipolar-bozukluk)** sayfasına bakabilir, randevu için **[randevu](/randevu)** sayfasını kullanabilirsiniz.
+Bipolar bozukluktan şüphelenildiğinde hangi belirtilere bakıldığını ve Adana Çukurova'daki muayenehanemde sürecin nasıl ilerlediğini [bipolar bozukluk](/bipolar-bozukluk) sayfasında bulabilirsiniz.

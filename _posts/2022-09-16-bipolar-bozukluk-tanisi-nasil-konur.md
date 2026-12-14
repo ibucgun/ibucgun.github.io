@@ -5,7 +5,7 @@ permalink: /:title
 author: "Uzm. Dr. İsmail Buçgün"
 category: "Bipolar Bozukluk"
 description: Bipolar duygudurum bozukluğu tanısı nasıl konur? Ayırıcı tanısı nasıl yapılır?
-last_modified_at: 2026-10-13
+last_modified_at: 2026-12-14
 ---
 
 ## Tanı Nasıl Konur?
@@ -18,4 +18,4 @@ Bipolar bozukluğa benzeyen diğer hastalıklardan ayırt etmek için çeşitli 
 
 Ayırıcı tanı yapılırken psikotik belirtilerin bulunması, sık tedavi/doktor değişikliği olması, madde kullanımının eşlik etmesi, ek psikiyatrik tanıların bulunması ayırıcı tanıyı zorlaştıran durumlardır. **Hastaların 3'te 1'inde psikiyatrik bir ek tanı bulunur.** Mümkünse aynı psikiyatri uzmanı ile işbirliğini sürdürüp takip ve tedaviye devam etmek ayırıcı tanıyı kolaylaştırır.
 
-Adana'da psikiyatri alanında hizmet veren muayenehanemde bipolar bozukluk tanılı hastalara güncel tedavi kılavuzları doğrultusunda ve klinik deneyimimle tanı, tedavi ve takip hizmeti vermekteyim. Değerlendirme ve tedavi süreci hakkında ayrıntılı bilgi için **[bipolar bozukluk](/bipolar-bozukluk)** sayfasına bakabilir, randevu için **[randevu](/randevu)** sayfasını kullanabilirsiniz.
+Adana Çukurova'daki muayenehanemde tanı için geçmişteki depresyon, mani ve hipomani dönemlerini ayrıntılı olarak soruyorum. Mümkünse hastanın bir yakınının da görüşmeye katılması yararlı oluyor. Değerlendirme ve tedavi sürecini [bipolar bozukluk](/bipolar-bozukluk) sayfasında anlattım.
