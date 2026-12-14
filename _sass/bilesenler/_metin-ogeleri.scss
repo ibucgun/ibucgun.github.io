@@ -1,5 +1,5 @@
 // İçerikte kullanılabilecek genel öğeler: alıntı (blockquote), kod (pre, code), tablo.
-// Şu an hiçbir sayfada yok; yeni blog yazılarında kullanılabilir diye duruyor.
+// Tablo blog yazılarında kullanılıyor; alıntı ve kod yeni yazılarda kullanılabilir diye duruyor.
 
 blockquote {
   background-color: $white;
@@ -50,6 +50,12 @@ table {
   overflow-x: auto;
   border: 01px solid $border;
 
+  // Telefonda sütunlar sığsın; yine sığmayan tablo sayfayı genişletmeden kendi içinde kayar.
+  @include media_mobile {
+    display: block;
+    font-size: $fs-sm;
+  }
+
   & + table {
     margin-top: 30px;
   }
@@ -62,6 +68,10 @@ table {
 
   th, td {
     padding: 10px 15px;
+
+    @include media_mobile {
+      padding: 8px 6px;
+    }
   }
 
   th {
