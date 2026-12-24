@@ -4,7 +4,7 @@ title: "Dirençli Depresyon Bipolar Bozukluk Olabilir mi?"
 seo_title: "Dirençli Depresyon ve Bipolar Bozukluk"
 author: "Uzm. Dr. İsmail Buçgün"
 category: "Bipolar Bozukluk"
-description: "Dirençli depresyon bazı hastalarda bipolar bozukluğun depresyon dönemi olabilir. İlaçların işe yaramaması tek başına bu tanıyı koydurmaz."
+description: "Tedaviye dirençli depresyon bazı hastalarda bipolar bozukluğun depresif dönemi olabilir. Antidepresanların fayda etmemesi tek başına bu tanıyı koydurmaz."
 published: false
 last_modified_at: 2026-12-14
 refs:
@@ -19,13 +19,13 @@ refs:
   - "Vieta E, McIntyre RS, Suppes T, et al. Defining treatment-resistant bipolar depression: recommendations from the ISBD Task Force. <i>Bipolar Disord.</i> 2025;27(6):411-423. doi:10.1111/bdi.70048"
 ---
 
-En az iki antidepresan yeterli doz ve sürede kullanıldığı hâlde yeterli yanıt alınamayan depresyona genellikle tedaviye dirençli depresyon denir. Dirençli görünen depresyonların çoğu bipolar bozukluk değildir. Hastaların küçük ama önemli bir bölümünde ise bipolar bozukluk ya da ona yakın, daha hafif bir tablo gözden kaçmış olabilir.<sup>[1]</sup> Bu nedenle ilaçlara yanıt alınamadığında tanının da yeniden değerlendirilmesi önerilir.<sup>[1][2]</sup>
+En az iki antidepresan yeterli doz ve sürede kullanıldığı hâlde yeterli yanıt alınamayan depresyonu genellikle tedaviye dirençli depresyon olarak tanımlıyoruz. Tedaviye dirençli depresyonu olan hastaların küçük ama önemli bir bölümünde ise bipolar bozukluk gibi gözden kaçmış bir tanı olabilir.<sup>[1]</sup> Bu nedenle güncel tedavi kılavuzlarında ilaçlara yanıt alınamadığında tanının da yeniden değerlendirilmesi önerilir.<sup>[1][2]</sup>
 
-Yetersiz doz ya da süre, ilacın düzenli alınmaması, bedensel hastalıklar ve madde kullanımı da depresyonun dirençli görünmesine yol açabilir.<sup>[1]</sup> Bu nedenlerin nasıl araştırıldığını [tedaviye dirençli depresyon](/tedaviye-direncli-depresyon#degerlendirme) sayfasında anlattım.
+Yetersiz doz ya da süre, ilacın düzenli alınmaması, bedensel hastalıklar ve madde kullanımı da tedavi yanıtını etkileyerek depresyonun dirençli olarak tanımlanmasına katkıda bulunabilir.<sup>[1]</sup> Bu nedenlerin nasıl araştırıldığını [tedaviye dirençli depresyon](/tedaviye-direncli-depresyon#degerlendirme) sayfasında anlattım.
 
 ## Dirençli depresyonun altında neden bipolar bozukluk olabilir?
 
-Dirençli depresyonun altında bipolar bozukluk bulunabilir, çünkü bipolar bozukluk çoğu hastada depresyonla başlar ve yükselme dönemleri kolayca gözden kaçar. Yükselme dönemleri mani ve hipomanidir. Manide duygudurum ve enerji belirgin biçimde yükselir, bazı hastalarda coşku yerine sinirlilik öne çıkar. Hipomani aynı tablonun daha hafif seyreden biçimidir.<sup>[3]</sup>
+Bipolar bozukluk çoğu hastada depresyonla başlar ve yükselme dönemleri kolayca gözden kaçar. Tedaviye dirençli depresyon olarak tanımladığımız hastalarda da gözden kaçmış yükselme dönemleri olabilir. Yükselme dönemleri mani ve hipomanidir. Manide duygudurum ve enerji belirgin biçimde yükselir, bazı hastalarda coşku yerine sinirlilik öne çıkar. Hipomani aynı tablonun daha hafif seyreden biçimidir.<sup>[3]</sup> 
 
 Bipolar bozukluğu olan 1.081 hastanın incelendiği bir çalışmada ilk hastalık dönemi hastaların %59'unda depresyondu. Mani yaşanmayan, hipomani ve depresyon dönemleriyle seyreden bipolar II bozuklukta bu oran %78'e çıkıyordu.<sup>[5]</sup> Birçok çalışmanın sonuçlarını birlikte değerlendiren bir meta-analizde, bu bilgiyi veren dokuz çalışmadan benzer bir oran (%58) elde edilmiştir.<sup>[6]</sup>
 
