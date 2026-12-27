@@ -30,11 +30,19 @@
   .sema-etki { stroke: $sema-alan; stroke-width: 1.5; stroke-dasharray: 4 3; transform-box: fill-box; transform-origin: center; }
   .sema-plaka { fill: $white; stroke: $brand-dark; stroke-width: 2.5; stroke-linejoin: round; }
   .sema-plaka-alt { fill: $brand-line-strong; stroke: $brand-dark; stroke-width: 2.5; stroke-linejoin: round; }
-  .sema-tel { fill: none; stroke: $brand; stroke-width: 1.5; }
-  .sema-delik { fill: $brand-line; stroke: $brand-dark; stroke-width: 2; }
+  .sema-tel { fill: none; stroke: $brand; stroke-width: 1.5; stroke-opacity: 0.45; }
+  // Sargı gövdenin içinde: yalnızca atım anında belirir
+  .sema-tel-gizli { stroke-opacity: 0; }
+  // Başlık gövdesi: içe düşen gölge kenarı yuvarlatılmış gösterir, dış çizgi üstte kalır
+  .sema-ince { stroke-width: 1.75; }
+  .sema-pah { fill: none; stroke: $brand-line; stroke-width: 7; stroke-linejoin: round; }
+  .sema-kenar { fill: none; stroke: $brand-dark; stroke-width: 1.75; stroke-linejoin: round; }
   .sema-govde { fill: $white; }
+  .sema-delik { fill: none; stroke: $brand; stroke-width: 1.2; stroke-opacity: 0.6; }
+  .sema-dugme { fill: none; stroke: $brand; stroke-width: 4; stroke-linecap: round; }
   .sema-tutamak { fill: $brand-dark; }
   .sema-kablo { fill: none; stroke: $text-muted; stroke-width: 5; stroke-linecap: round; }
+  .sema-kablo-bogum { fill: none; stroke: $brand-line-strong; stroke-width: 3.5; stroke-dasharray: 1.2 2.2; }
   .sema-atim { fill: none; stroke: $sema-alan; stroke-width: 3.5; stroke-linecap: round; }
   .sema-hedef { fill: $sema-alan; }
   .sema-hale { fill: $sema-alan; fill-opacity: 0.3; }
@@ -47,6 +55,7 @@
   &.oynat .sema-atim-3 { animation-delay: 0.24s; }
   &.oynat .sema-hale { animation: sema-hale 1.5s ease-out 3 both; }
   &.oynat .sema-tel { animation: sema-sargi-atim 1.6s ease-out 3 both; }
+  &.oynat .sema-tel-gizli { animation-name: sema-sargi-belirme; }
   &.oynat .sema-etki { animation: sema-yayilma 1.6s ease-out 3 both; }
 }
 
@@ -56,6 +65,13 @@
   15% { stroke-width: 5; }
   60% { stroke-width: 1.5; }
   100% { stroke-width: 1.5; }
+}
+
+@keyframes sema-sargi-belirme {
+  0% { stroke-opacity: 0; stroke-width: 1.5; }
+  15% { stroke-opacity: 0.6; stroke-width: 4; }
+  60% { stroke-opacity: 0; stroke-width: 1.5; }
+  100% { stroke-opacity: 0; stroke-width: 1.5; }
 }
 
 @keyframes sema-yayilma {
