@@ -50,10 +50,12 @@
   .sema-no { fill: $brand; }
   .sema-no-yazi { fill: $white; font-size: 23px; font-weight: 600; text-anchor: middle; }
 
-  &.oynat .sema-atim { animation: sema-atim 1.5s ease-out 3 both; }
-  &.oynat .sema-atim-2 { animation-delay: 0.12s; }
-  &.oynat .sema-atim-3 { animation-delay: 0.24s; }
-  &.oynat .sema-hale { animation: sema-hale 1.5s ease-out 3 both; }
+  // Sıra: başlık, dalgalar, hedef. Hepsinin turu 1.6s olmalı, yoksa her turda araları açılır.
+  // İkinci gecikme (4.8s + ilk gecikme): turlar bitince çizim durağan haline yumuşak döner.
+  &.oynat .sema-atim { animation: sema-atim 1.6s ease-out 0.12s 3 backwards, sema-geri-gelme 0.5s ease-out 4.92s; }
+  &.oynat .sema-atim-2 { animation-delay: 0.24s, 5.04s; }
+  &.oynat .sema-atim-3 { animation-delay: 0.36s, 5.16s; }
+  &.oynat .sema-hale { animation: sema-atim 1.6s ease-out 0.48s 3 backwards, sema-geri-gelme 0.5s ease-out 5.28s; }
   &.oynat .sema-tel { animation: sema-sargi-atim 1.6s ease-out 3 both; }
   &.oynat .sema-tel-gizli { animation-name: sema-sargi-belirme; }
   &.oynat .sema-etki { animation: sema-yayilma 1.6s ease-out 3 both; }
@@ -83,15 +85,13 @@
 
 @keyframes sema-atim {
   0% { opacity: 0; }
-  25% { opacity: 1; }
-  70% { opacity: 0.15; }
-  100% { opacity: 1; }
+  18% { opacity: 1; }
+  60% { opacity: 0; }
+  100% { opacity: 0; }
 }
 
-@keyframes sema-hale {
-  0% { opacity: 0.2; }
-  40% { opacity: 1; }
-  75% { opacity: 0.3; }
+@keyframes sema-geri-gelme {
+  0% { opacity: 0; }
   100% { opacity: 1; }
 }
 
