@@ -1,0 +1,207 @@
+// Tedavi sürecinin görsel anlatımı: çalışma şeması (.tms-sema), rakam kutuları (.rakamlar) ve
+// adım adım süreç (.surec). Kullanan: /tms.
+
+// Çalışma şeması: satır içi SVG; renkleri buradan alır. Betik, şema ekrana girince .oynat ekler:
+// atımlar 5 saniyeden kısa sürer ve durur. Betik çalışmazsa şema hareketsiz ve eksiksiz görünür.
+.tms-sema {
+  background: $brand-wash;
+  border: 1px solid $brand-line;
+  border-radius: 18px;
+  padding: 24px;
+
+  @include media_mobile { padding: 18px 14px; border-radius: 14px; }
+
+  svg {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  figcaption { margin-top: 18px; }
+
+  .sema-bas { fill: $white; stroke: $text-muted; stroke-width: 2.5; stroke-linejoin: round; }
+  .sema-yuz { fill: none; stroke: $text-muted; stroke-width: 2; stroke-linecap: round; }
+  .sema-goz { fill: $text-body; }
+  .sema-kas { fill: none; stroke: $text-body; stroke-width: 2.8; stroke-linecap: round; }
+  .sema-kulak { fill: $white; stroke: $text-muted; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .sema-beyin { fill: $brand-tint; stroke: $brand; stroke-width: 2; stroke-linejoin: round; }
+  .sema-sap-kenar { fill: none; stroke-width: 2; }
+  .sema-gecis-dolgu { stop-color: $brand-tint; }
+  .sema-gecis-kenar { stop-color: $brand; }
+  .sema-kivrim { fill: none; stroke: $brand-line-strong; stroke-width: 2; stroke-linecap: round; }
+  .sema-ana-kivrim { stroke: $brand; }
+  .sema-baslik { fill: none; stroke: $brand-dark; stroke-width: 14; stroke-linecap: round; }
+  .sema-sargi { fill: none; stroke: $brand-line-strong; stroke-width: 2.5; stroke-linecap: round; }
+  .sema-kol { stroke: $brand-dark; stroke-width: 10; stroke-linecap: round; }
+  .sema-kablo { fill: none; stroke: $text-muted; stroke-width: 5; stroke-linecap: round; }
+  .sema-atim { fill: none; stroke: $brand; stroke-width: 3.5; stroke-linecap: round; }
+  .sema-hedef { fill: $brand; }
+  .sema-hale { fill: rgba($brand, $alpha-strong); }
+  .sema-isaret { stroke: $text-muted; stroke-width: 1.5; }
+  .sema-no { fill: $brand; }
+  .sema-no-yazi { fill: $white; font-size: 17px; font-weight: 600; text-anchor: middle; }
+
+  &.oynat .sema-atim { animation: sema-atim 1.5s ease-out 3 both; }
+  &.oynat .sema-atim-2 { animation-delay: 0.12s; }
+  &.oynat .sema-atim-3 { animation-delay: 0.24s; }
+  &.oynat .sema-hale { animation: sema-hale 1.5s ease-out 3 both; }
+}
+
+@keyframes sema-atim {
+  0% { opacity: 0; }
+  25% { opacity: 1; }
+  70% { opacity: 0.15; }
+  100% { opacity: 1; }
+}
+
+@keyframes sema-hale {
+  0% { opacity: 0.2; }
+  40% { opacity: 1; }
+  75% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+
+// Şemadaki numaraların açıklaması: masaüstünde üç sütun, telefonda alt alta
+.sayfa-metni .sema-aciklama {
+  list-style: none;
+  counter-reset: sema;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 20px 0 0;
+  padding: 0;
+
+  @include media_mobile { grid-template-columns: 1fr; gap: 12px; }
+
+  li {
+    counter-increment: sema;
+    position: relative;
+    margin: 0;
+    padding-left: 34px;
+    font-size: $fs-md;
+    line-height: 1.5;
+    text-align: left;
+
+    &::before {
+      content: counter(sema);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: $brand;
+      color: $white;
+      font-size: $fs-xs;
+      font-weight: 600;
+      line-height: 24px;
+      text-align: center;
+    }
+  }
+
+  strong { display: block; }
+}
+
+// Rakam kutuları: masaüstünde dört, telefonda iki sütun
+.sayfa-metni .rakamlar {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 2rem 0;
+  padding: 0;
+
+  @include media_mobile { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+
+  li {
+    margin: 0;
+    padding: 18px 12px;
+    background: $brand-wash;
+    border: 1px solid $brand-line;
+    border-radius: 14px;
+    font-size: $fs-sm;
+    line-height: 1.45;
+    text-align: center;
+    -webkit-hyphens: manual;
+    hyphens: manual;
+  }
+
+  strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: $fs-xl;
+    line-height: 1.3;
+    color: $brand;
+
+    @include media_mobile { font-size: $fs-lg; }
+  }
+}
+
+// Süreç: solda numaralar ve onları bağlayan çizgi, sağda zaman etiketi, başlık ve metin
+.sayfa-metni .surec {
+  list-style: none;
+  counter-reset: surec;
+  margin: 2rem 0;
+  padding: 0;
+
+  > li {
+    counter-increment: surec;
+    position: relative;
+    margin: 0;
+    padding: 0 0 34px 62px;
+
+    @include media_mobile { padding: 0 0 28px 46px; }
+
+    &::before {
+      content: counter(surec);
+      position: absolute;
+      z-index: 1;
+      left: 0;
+      top: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: $brand;
+      color: $white;
+      font-size: $fs-lg;
+      font-weight: 600;
+      line-height: 40px;
+      text-align: center;
+
+      @include media_mobile { width: 32px; height: 32px; line-height: 32px; font-size: $fs-base; }
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 19px;
+      top: 40px;
+      bottom: 0;
+      width: 2px;
+      background: $brand-line-strong;
+
+      @include media_mobile { left: 15px; top: 32px; }
+    }
+
+    &:last-child { padding-bottom: 0; }
+    &:last-child::after { display: none; }
+  }
+
+  h3 {
+    margin: 0 0 8px;
+    font-size: $fs-xl;
+    color: $text-strong;
+  }
+
+  p { margin: 0; }
+
+  .surec-zaman {
+    display: block;
+    font-size: $fs-sm;
+    font-weight: 600;
+    line-height: 1.5;
+    color: $brand;
+  }
+}

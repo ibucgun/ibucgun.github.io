@@ -42,6 +42,56 @@ TMS özel bir cihaz tarafından, yoğunlaştırılmış manyetik atımların ard
 </p>
 
 
+<figure class="tms-sema" id="tms-sema">
+  <svg viewBox="106 -22 372 368" role="img" aria-labelledby="sema-baslik-metni">
+    <title id="sema-baslik-metni">TMS'nin çalışma şeması: baş üzerindeki uygulama başlığından çıkan manyetik atımlar hedef beyin bölgesine ulaşır</title>
+    <defs>
+      <!-- Beyin sapı aşağı doğru silinerek biter -->
+      <linearGradient id="sema-sap-dolgu" gradientUnits="userSpaceOnUse" x1="0" y1="222" x2="0" y2="270"><stop class="sema-gecis-dolgu" offset="0"/><stop class="sema-gecis-dolgu" offset="1" stop-opacity="0"/></linearGradient>
+      <linearGradient id="sema-sap-kenar" gradientUnits="userSpaceOnUse" x1="0" y1="222" x2="0" y2="270"><stop class="sema-gecis-kenar" offset="0"/><stop class="sema-gecis-kenar" offset="1" stop-opacity="0"/></linearGradient>
+    </defs>
+    <!-- Baş ve yüz (yandan) -->
+    <path class="sema-bas" d="M268 346C267 329 263 316 254 306C240 308 222 307 209 302C197 297 193 287 195 276C196 270 194 266 191 262C187 259 186 253 190 249C184 246 183 239 187 234C189 230 188 226 185 223C177 224 169 221 168 215C168 209 176 197 181 186C184 178 185 171 183 164C180 157 179 148 180 138C184 84 236 40 308 40C386 40 438 92 438 160C438 200 425 225 413 246C402 266 403 310 417 346"/>
+    <path class="sema-yuz" d="M190 249C195 250 200 249 205 246M185 223C190 223 194 221 195 217C196 212 193 208 189 208M196 179C203 181 211 179 217 174M254 306C284 299 307 276 316 244C318 235 320 226 323 217M328 268C323 292 312 314 298 332"/>
+    <ellipse class="sema-goz" cx="199" cy="173" rx="3" ry="5"/>
+    <path class="sema-kas" d="M195 167C203 164 211 168 217 174M190 152C198 145 211 145 223 153"/>
+    <!-- Beyin sapı, beyincik, beyin -->
+    <path class="sema-sap-dolgu" fill="url(#sema-sap-dolgu)" d="M326 196C334 214 339 236 340 272L361 272C358 248 358 228 360 212Z"/>
+    <path class="sema-sap-kenar" stroke="url(#sema-sap-kenar)" d="M326 196C334 214 339 236 340 272M360 212C358 228 358 248 361 272"/>
+    <path class="sema-beyin" d="M346 196C362 188 392 184 410 178C418 198 400 224 376 224C357 224 344 211 346 196Z"/>
+    <path class="sema-kivrim" d="M353 203C371 203 393 198 409 190M356 211C372 212 390 208 403 201M364 218C374 219 384 217 392 213"/>
+    <path class="sema-beyin" d="M204 150C198 108 240 60 306 57C372 55 420 100 421 152C421 170 412 181 396 184C372 188 352 192 336 198C312 207 276 208 258 197C246 189 246 178 254 171C236 174 212 170 204 150Z"/>
+    <path class="sema-kivrim sema-ana-kivrim" d="M254 171C276 167 308 160 340 139M320 57C313 78 323 92 309 108C302 122 305 134 297 150"/>
+    <path class="sema-kivrim" d="M291 61C284 82 293 96 281 112C276 124 279 134 272 148M347 66C340 84 349 98 335 112C331 120 332 124 328 131M274 82C258 82 242 90 228 104M264 122C250 118 234 126 219 141M346 105C362 95 380 104 397 118M398 92C390 104 397 112 389 126M264 185C292 184 324 176 354 158M288 197C318 194 346 182 372 169M374 149C386 144 400 149 414 158"/>
+    <!-- Kulak -->
+    <path class="sema-kulak" transform="translate(-14 -44) scale(1.06)" d="M322 214C316 202 326 192 338 195C350 199 350 214 343 224C338 231 338 242 329 242C322 242 320 234 322 226C318 223 319 218 322 214M328 212C328 201 342 202 341 213C340 221 332 222 332 231M322 217C326 217 328 220 326 225"/>
+    <!-- Hedef bölge -->
+    <circle class="sema-hale" cx="245" cy="102" r="21"/>
+    <circle class="sema-hedef" cx="245" cy="102" r="7"/>
+    <!-- Uygulama başlığı (bobin): başın eğimini izleyen iki kanat, sap ve kablo -->
+    <g transform="translate(214 63) rotate(-38)">
+      <path class="sema-kablo" d="M0 -34C0 -54 -16 -60 -40 -54"/>
+      <path class="sema-kol" d="M0 -8L0 -32"/>
+      <path class="sema-baslik" d="M-60 5C-44 -1 -24 -5 0 -5C24 -5 44 -1 60 5"/>
+      <path class="sema-sargi" d="M-55 3C-42 -1 -28 -4 -12 -5M12 -5C28 -4 42 -1 55 3"/>
+      <path class="sema-atim" d="M-22 10Q0 18 22 10"/>
+      <path class="sema-atim sema-atim-2" d="M-16 19Q0 26 16 19"/>
+      <path class="sema-atim sema-atim-3" d="M-10 28Q0 33 10 28"/>
+    </g>
+    <path class="sema-isaret" d="M136 112L168 101M300 6L243 68M136 172L237 107"/>
+    <circle class="sema-no" cx="124" cy="116" r="14"/><text class="sema-no-yazi" x="124" y="122">1</text>
+    <circle class="sema-no" cx="308" cy="-4" r="14"/><text class="sema-no-yazi" x="308" y="2">2</text>
+    <circle class="sema-no" cx="124" cy="179" r="14"/><text class="sema-no-yazi" x="124" y="185">3</text>
+  </svg>
+  <ol class="sema-aciklama">
+    <li><strong>Uygulama başlığı</strong> Baş üzerine yerleştirilir.</li>
+    <li><strong>Manyetik atımlar</strong> Ardışık ve odaklanmış biçimde gönderilir.</li>
+    <li><strong>Hedef beyin bölgesi</strong> Hastalığa göre belirlenir.</li>
+  </ol>
+  <figcaption>Şematik gösterimdir; başlığın yeri ve hedef bölge hastalığa ve protokole göre değişir.</figcaption>
+</figure>
+
+
 <!-- Bölüm 2 -->
 <h2 id="derin-tms-farki">2. Derin TMS'nin farkı nedir?</h2>
 
@@ -113,6 +163,13 @@ Bunlar dışında, psikiyatri alanı dışındaki bazı nörolojik durumlar (mig
 Herhangi bir anestezi uygulaması olmadan hasta tamamen uyanıkken uygulanan bir tedavi yöntemidir. Her hastalık için özel olarak belirlenen beyin bölgeleri kafa üstünden ölçüm yapılarak belirlenir. Ardışık seanslar şeklinde uygulanır. <b>Her bir seans hastalık ve protokole göre değişmekle birlikte yaklaşık 30-40 dakika sürmektedir. Depresyonda haftada 5 gün, ortalama 4 hafta süreyle toplamda 20 seans uygulanır. Hastanın yanıt durumuna göre ek seanslar uygulanabilir.</b><sup>[14]</sup> Seanslar sonrasında hasta günlük yaşamına hemen dönebilir.
 </p>
 
+<ul class="rakamlar">
+  <li><strong>30-40 dk</strong> Bir seansın yaklaşık süresi</li>
+  <li><strong>Haftada 5 gün</strong> Depresyonda uygulama sıklığı</li>
+  <li><strong>20 seans</strong> Depresyonda ortalama, yaklaşık 4 hafta</li>
+  <li><strong>30 seans</strong> OKB'de, yaklaşık 6 hafta</li>
+</ul>
+
 <p>
 Düzenli ve ardışık uygulama ile etkisini gösteren bir tedavi yöntemidir, bu nedenle tedavi sürecine uyum çok önemlidir. <b>Depresyonda (anksiyetenin eşlik ettiği depresyon dahil) ortalama 20 seans, OKB tedavisinde 30 seans uygulama gerekir. Yani depresyon için yaklaşık 4 hafta, OKB için yaklaşık 6 hafta süren bir tedavi sürecidir.</b><sup>[3,14]</sup> Diğer hastalıklarda uygulanacak protokol ve seans sayısına, değerlendirme sonrasında hekim karar vermektedir.
 </p>
@@ -121,6 +178,10 @@ Düzenli ve ardışık uygulama ile etkisini gösteren bir tedavi yöntemidir, b
   <img src="/images/tmsuygulama.webp" width="800" height="473" alt="Uzm. Dr. İsmail Buçgün TMS Uygulama Fotoğrafı" loading="lazy">
   <figcaption>TMS Uygulaması</figcaption>
 </figure>
+
+<p>
+Muayenehanedeki uygulamanın adımları <a href="#nasil-uyguluyorum">9. bölümde</a> yer almaktadır.
+</p>
 
 
 <!-- Bölüm 5 -->
@@ -186,21 +247,45 @@ Uygulanan protokol, kullanılan cihaz ve başlık gibi pek çok değişkene gör
 TMS ve derin TMS uygulamalarında <b>güncel kılavuzlarda tanımlı protokolleri</b>, hastanın klinik durumuna göre seçerek uyguluyorum.
 </p>
 
-<ol>
-  <li><b>İlk olarak ayrıntılı bir psikiyatrik değerlendirme yapıp hastanın bugünkü durumunu ve geçmişte aldığı tedavileri değerlendiriyorum. Hastalık için güncel tedavi kılavuzları ve algoritmalarına göre bir tedavi planı oluşturuyorum.</b> Tüm bunlara ek olarak TMS veya derin TMS tedavisi gerekli mi, gerekliyse kişiye uygulanmasına engel bir durum var mı diye değerlendiriyorum. <b>Tedavi direnci durumunda gerekliyse ilaç tedavisini kanıta dayalı tıp prensipleri çerçevesinde hastanın bireysel ihtiyaçlarına göre düzenliyorum.</b></li>
-
-  <li>İlk seansta hastanın ölçümlerini yapıp uygulanacak protokol, uygulama bölgesi, birden fazla protokol uygulanıp uygulanmayacağı, hangi başlıkla uygulama yapılacağı gibi konularda karar verip, beynin uyarılma eşiğini motor alandan tespit ederek tedavi sürecini başlatıyorum.</li>
-
-  <li><b>Haftada 1 kez klinik görüşme ile süreci değerlendirip, gerekliyse ve başlandıysa ilaç tedavisini düzenliyorum.</b></li>
-
-  <li>Başta belirlenen seans sayısı uygulanmasına rağmen yanıt veren fakat yeterince düzelmeyen hastalarda ek seans gerekliliğini değerlendirip gerekirse ek 5-10 seans uyguluyorum.</li>
-
-  <li><b>Hastanın durumuna göre değişmekle birlikte genellikle 1 ay sonra bir kontrol görüşmesi ile süreci değerlendiriyorum.</b></li>
-
-  <li>Akut TMS/Derin TMS tedavisi sonrası hastanın kronik bir ruhsal hastalığı varsa hastalığının gerektirdiği sürelerde takibine devam ediyorum.</li>
-
-  <li><b>Bu akut tedavi ile yeterince düzelemeyen hastalarda güncel tedavi kılavuzları, algoritmalar ve bilimsel çalışmalar doğrultusunda sonraki basamak tedavileri planlıyor, muayenehanede uygulanmayan tedaviler için hastaları ilgili merkezlere yönlendiriyor ve takibe devam ediyorum.</b></li>
+<ol class="surec">
+  <li>
+    <span class="surec-zaman">Tedaviden önce</span>
+    <h3>Psikiyatrik değerlendirme</h3>
+    <p><b>İlk olarak ayrıntılı bir psikiyatrik değerlendirme yapıp hastanın bugünkü durumunu ve geçmişte aldığı tedavileri değerlendiriyorum. Hastalık için güncel tedavi kılavuzları ve algoritmalarına göre bir tedavi planı oluşturuyorum.</b> Tüm bunlara ek olarak TMS veya derin TMS tedavisi gerekli mi, gerekliyse kişiye uygulanmasına engel bir durum var mı diye değerlendiriyorum. <b>Tedavi direnci durumunda gerekliyse ilaç tedavisini kanıta dayalı tıp prensipleri çerçevesinde hastanın bireysel ihtiyaçlarına göre düzenliyorum.</b></p>
+  </li>
+  <li>
+    <span class="surec-zaman">İlk seans</span>
+    <h3>Ölçüm ve tedavinin başlangıcı</h3>
+    <p>İlk seansta hastanın ölçümlerini yapıp uygulanacak protokol, uygulama bölgesi, birden fazla protokol uygulanıp uygulanmayacağı, hangi başlıkla uygulama yapılacağı gibi konularda karar verip, beynin uyarılma eşiğini motor alandan tespit ederek tedavi sürecini başlatıyorum.</p>
+  </li>
+  <li>
+    <span class="surec-zaman">Haftada 1 kez</span>
+    <h3>Klinik görüşme</h3>
+    <p><b>Haftada 1 kez klinik görüşme ile süreci değerlendirip, gerekliyse ve başlandıysa ilaç tedavisini düzenliyorum.</b></p>
+  </li>
+  <li>
+    <span class="surec-zaman">Belirlenen seanslar bitince</span>
+    <h3>Gerekirse ek seanslar</h3>
+    <p>Başta belirlenen seans sayısı uygulanmasına rağmen yanıt veren fakat yeterince düzelmeyen hastalarda ek seans gerekliliğini değerlendirip gerekirse ek 5-10 seans uyguluyorum.</p>
+  </li>
+  <li>
+    <span class="surec-zaman">Genellikle 1 ay sonra</span>
+    <h3>Kontrol görüşmesi</h3>
+    <p><b>Hastanın durumuna göre değişmekle birlikte genellikle 1 ay sonra bir kontrol görüşmesi ile süreci değerlendiriyorum.</b></p>
+  </li>
+  <li>
+    <span class="surec-zaman">Tedaviden sonra</span>
+    <h3>Kronik hastalıkta takip</h3>
+    <p>Akut TMS/Derin TMS tedavisi sonrası hastanın kronik bir ruhsal hastalığı varsa hastalığının gerektirdiği sürelerde takibine devam ediyorum.</p>
+  </li>
+  <li>
+    <span class="surec-zaman">Yeterli düzelme olmazsa</span>
+    <h3>Sonraki basamak tedaviler</h3>
+    <p><b>Bu akut tedavi ile yeterince düzelemeyen hastalarda güncel tedavi kılavuzları, algoritmalar ve bilimsel çalışmalar doğrultusunda sonraki basamak tedavileri planlıyor, muayenehanede uygulanmayan tedaviler için hastaları ilgili merkezlere yönlendiriyor ve takibe devam ediyorum.</b></p>
+  </li>
 </ol>
+
+{% comment %} Video yeri: "İlk seansta ne olur?" videosu hazır olunca buraya, süreç adımlarının altına eklenir. {% endcomment %}
 
 <div class="kaynaklar" id="kaynaklar">
 <h3>Kaynaklar</h3>
@@ -244,4 +329,17 @@ TMS ve derin TMS uygulamalarında <b>güncel kılavuzlarda tanımlı protokoller
 
 </div>
 
-
+<script>
+  // Çalışma şeması ekrana girince atımları bir kez oynatır; hareketi azaltmayı seçen kullanıcıda oynatmaz.
+  (function () {
+    var sema = document.getElementById('tms-sema');
+    if (!sema || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var gozlemci = new IntersectionObserver(function (kayitlar) {
+      if (!kayitlar[0].isIntersecting) return;
+      sema.classList.add('oynat');
+      gozlemci.disconnect();
+    }, { threshold: 0.5 });
+    gozlemci.observe(sema);
+  })();
+</script>
