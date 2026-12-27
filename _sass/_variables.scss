@@ -77,6 +77,11 @@ $danger-line:       #f1c6cf;
 // Üçüncü taraf marka rengi (yalnız ilgili butonda)
 $instagram:         #e1306c;
 
+// TMS şeması (yalnızca /tms çizimleri)
+$sema-beyin:        #f8e3e6;   // beyin silüeti, pastel pembe
+$sema-beyin-cizgi:  #cc97a1;   // beyin dış çizgisi ve kıvrımları
+$sema-alan:         #2b6c9e;   // manyetik alanın ulaştığı bölge; pembeden ve yeşil başlıktan ayrılsın diye mavi
+
 // Saydamlık — rgba($brand, $alpha-…) ve rgba($shadow-color, $shadow-…) ile kullanılır
 $alpha-soft:        0.06;      // hafif marka gölgesi / zemin
 $alpha-mid:         0.12;      // orta: kenarlık, gölge

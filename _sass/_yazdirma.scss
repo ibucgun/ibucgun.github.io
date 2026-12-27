@@ -28,7 +28,7 @@
     h2, h3 { break-after: avoid; page-break-after: avoid; }
   }
 
-  .callout, .kaynaklar, .icindekiler, .tms-cta-section, .tms-sema, .rakamlar, .surec > li { break-inside: avoid; page-break-inside: avoid; }
+  .callout, .kaynaklar, .icindekiler, .tms-cta-section, .tms-sema, .rakamlar, .onaylar, .uygunluk, .surec > li { break-inside: avoid; page-break-inside: avoid; }
 
   // Sayfa sonu CTA'sı: buton düz metne döner, telefon numarası basılır
   .btn-whatsapp, .btn-instagram { display: none !important; }
